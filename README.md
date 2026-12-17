@@ -6,10 +6,12 @@
 
 ## С чего начать
 
+[Реестр проверок перед GPU-прогоном](specs/verification-checklist.md) — актуальные статусы, доказательства и оставшиеся блокеры.
+
 | Документ | Редакция | Назначение |
 | --- | --- | --- |
 | [specs/speech-processing.md](specs/speech-processing.md) | 0.6 | Цель, границы MVP, пользовательские сценарии, контракт самодостаточных JSON, событий и логов |
-| [specs/single-vm-deployment.md](specs/single-vm-deployment.md) | 0.3 | Два технических профиля, библиотеки и модели, требования к VM, стадии обработки, публикация и восстановление |
+| [specs/single-vm-deployment.md](specs/single-vm-deployment.md) | 0.4 | Технические профили A/B/C/D, библиотеки и модели, требования к VM, стадии обработки, публикация и восстановление |
 | [docs/development.md](docs/development.md) | — | Порядок реализации, первый короткий прогон и переход к полному сравнению |
 | [docs/research/research-evaluation-datasets.md](docs/research/research-evaluation-datasets.md) | 0.3 | Три выбранные записи, эталоны, ограничения и протокол внешней оценки |
 | [docs/research/research-tools-and-pipelines.md](docs/research/research-tools-and-pipelines.md) | 0.3 | Исследование инструментов и альтернатив, предшествующее детализации выбранных профилей |
